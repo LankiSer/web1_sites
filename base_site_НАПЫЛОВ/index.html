@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="blocks/hero.css">
+    <link rel="stylesheet" href="blocks/product.css">
+    <link rel="stylesheet" href="blocks/product_block.css">
+    <link rel="stylesheet" href="blocks/contacts.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const swiper = new Swiper(".swiper", {
+                direction: "horizontal",
+                slidesPerView: 1,
+                loop: true,
+                pagination: {
+                    el: ".swiper-pagination",
+                    clickable: true,
+                },
+                navigation: {
+                    nextEl: "swiper-button-next",
+                    prevEl: "swiper-button-prev",
+                },
+                mousewheel: true,
+            })
+        })
+    </script>
+    <title>document</title>
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <div class="header-wrapper">
+                <button class="btn">
+                    <div class="circle">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                    <span>
+                        о нас
+                    </span>
+                </button>
+                <a href="/" class="logo">
+                    <img src=" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQM8A3nPPE_zlrSUpcnw3rjlUnp29DxWvzqpg&s"
+                        alt="">
+                </a>
+                <button class="btn invert">
+                    <div class="circle">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                    <span>
+                        каталог
+                    </span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <section id="hero-block" class="hero-block margin-block">
+        <div class="container">
+            <div class="swiper">
+                <div class="swiper-wrapper">
+                    <div class="wrapper swiper-slide">
+                        <div class="left">
+                            <div class="main-info">
+                                <h1 class="main titel">
+                                    BRP ЛЮБАЯ ТЕХНИКА
+                                </h1>
+                                <p class="subtitele">
+                                    РАСКРЫВАЙ БЕЗДОРОЖЬЕ
+                                </p>
+                            </div>
+                            <button class="btn">
+                                <div class="circle">
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </div>
+                                <span>
+                                    перейти на каталог
+                                </span>
+                            </button>
+                        </div>
+                        <div class="right-side"
+                            style="background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3aRugNmoFc5_NhiMyJ5F3IsQtpKfZq2SKRg&s); ">
+                            <div class="product">
+                                <div class="image-holder">
+                                    <img src="https://brp.d-x.ru/wp-content/uploads/sites/2/2025/03/orv-atv-my25-can-am-outlander-xmr-1000r-hyper-silver-legion-red-0004lsa00-34fr-na.png"
+                                        alt="">
+                                </div>
+                                <div class="info-holder">
+                                    <div class="name">
+                                        OUTLANDER X MR 1000R
+                                    </div>
+                                    <div class="price-holder">
+                                        <div class="price">
+                                            2 750 000 руб
+                                        </div>
+                                        <div class="btn"><span>Заказать</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="wrapper swiper-slide">
+                        <div class="left">
+                            <div class="main-info">
+                                <h1 class="main titel">
+                                    BRP ЛЮБАЯ ТЕХНИКА
+                                </h1>
+                                <p class="subtitele">
+                                    РАСКРЫВАЙ БЕЗДОРОЖЬЕ
+                                </p>
+                            </div>
+                            <button class="btn">
+                                <div class="circle">
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </div>
+                                <span>
+                                    перейти на каталог
+                                </span>
+                            </button>
+                        </div>
+                        <div class="right-side"
+                            style="background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3aRugNmoFc5_NhiMyJ5F3IsQtpKfZq2SKRg&s); ">
+                            <div class="product">
+                                <div class="image-holder">
+                                    <img src="https://brp.d-x.ru/wp-content/uploads/sites/2/2025/03/orv-atv-my25-can-am-outlander-xmr-1000r-hyper-silver-legion-red-0004lsa00-34fr-na.png"
+                                        alt="">
+                                </div>
+                                <div class="info-holder">
+                                    <div class="name">
+                                        OUTLANDER X MR 1000R
+                                    </div>
+                                    <div class="price-holder">
+                                        <div class="price">
+                                            2 750 000 руб
+                                        </div>
+                                        <div class="btn"><span>Заказать</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="product-block" class="product-block margin-block">
+        <div class="container">
+            <h2>Наши товары</h2>
+            <div class="wrapper">
+                <div class="product">
+                    <div class="image-holder">
+                        <img src="https://brp.d-x.ru/wp-content/uploads/sites/2/2025/03/orv-atv-my25-can-am-outlander-xmr-1000r-hyper-silver-legion-red-0004lsa00-34fr-na.png"
+                            alt="">
+                    </div>
+                    <div class="info-holder">
+                        <div class="name">
+                            OUTLANDER X MR 1000R
+                        </div>
+                        <div class="price-holder">
+                            <div class="price">
+                                2 750 000 руб
+                            </div>
+                            <div class="btn"><span>Заказать</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="product">
+                    <div class="image-holder">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyLrdAqp7BPzTPi2iqN4R3R7HdgDNFBF4v5g&s"
+                            alt="">
+                    </div>
+                    <div class="info-holder">
+                        <div class="name">
+                            Can-am Outlander MAX XT-P 1000R
+                        </div>
+                        <div class="price-holder">
+                            <div class="price">
+                                2 9600 00 руб
+                            </div>
+                            <div class="btn"><span>Заказать</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="product">
+                    <div class="image-holder">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTf9Xs1VEB5-AZJ3yZR1UiUjswGsTj6QJ8low&s"
+                            alt="">
+                    </div>
+                    <div class="info-holder">
+                        <div class="name">
+                            Can-am Maverick R X RS
+                            999T DCT SAS 
+                        </div>
+                        <div class="price-holder">
+                            <div class="price">
+                                8 0450 00 руб
+                            </div>
+                            <div class="btn"><span>Заказать</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="product">
+                    <div class="image-holder">
+                        <img src="https://brp-pride.ru/local/cache/images/L25ldGNhdF9maWxlcy8xNDcvMzg2LzQ4NmJkZTA5LWI1OTQtNGY2Mi1hZTk1LTM2YzkzMjFlOGU4OC5wbmcuMTczNTMxNDM0MQ_q85.webp"
+                            alt="">
+                    </div>
+                    <div class="info-holder">
+                        <div class="name">
+                            BRP OUTLANDER MAX XT 850
+                        </div>
+                        <div class="price-holder">
+                            <div class="price">
+                                2 490 000 руб
+                            </div>
+                            <div class="btn"><span>Заказать</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="contact-block" class="contact-block margin-block">
+        <div class="container">
+            <div class="holder">
+                <h2>Контакты</h2>
+                <div class="wrapper">
+                    <div class="left-side">
+                        <div class="contact-holder">
+                            <div class="name ">Адрес офиса</div>
+                            <div class="value">г. Москва, М-9 Балтия, вл24</div>
+                        </div>
+                        <div class="contact-holder">
+                            <div class="name ">График работы </div>
+                            <div class="value">ежедневно: 8:00 - 21:00 продажи: 9:00 - 21:00</div>
+                        </div>
+                        <div class="contact-holder">
+                            <div class="name ">телефон</div>
+                            <div class="value">+7 (495) 154-67-11</div>
+                        </div>
+                    </div>
+                    <div class="right-side">
+                        <script type="text/javascript" charset="utf-8" async
+                            src="https://api-maps.yandex.ru/services/constructor/1.0/js/?um=constructor%3Afaa02b64f76871c6ea76a6793822acec3e453ce3bf47781b0cc3aff8121c56fb&amp;width=581&amp;height=488&amp;lang=ru_RU&amp;scroll=true"></script>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <footer>
+        <div class="container">
+            <div class="footer-wrapper">
+                <a href="/" class="logo">
+                    <img src=" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQM8A3nPPE_zlrSUpcnw3rjlUnp29DxWvzqpg&s"
+                        alt="">
+                </a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

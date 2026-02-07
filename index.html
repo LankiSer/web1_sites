@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web1 Sites - Портфолио проектов</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            color: white;
+            padding: 40px 20px;
+            margin-bottom: 40px;
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .project-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            text-decoration: none;
+            color: inherit;
+            display: block;
+        }
+
+        .project-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+        }
+
+        .project-image {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+
+        .project-content {
+            padding: 25px;
+        }
+
+        .project-title {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        .project-author {
+            font-size: 0.9rem;
+            color: #666;
+            margin-bottom: 15px;
+        }
+
+        .project-description {
+            font-size: 0.95rem;
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+
+        .project-btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-radius: 8px;
+            font-weight: 500;
+            transition: opacity 0.3s ease;
+        }
+
+        .project-btn:hover {
+            opacity: 0.9;
+        }
+
+        footer {
+            text-align: center;
+            color: white;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        footer a {
+            color: white;
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+            }
+
+            .subtitle {
+                font-size: 1rem;
+            }
+
+            .projects-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            header {
+                padding: 30px 15px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 1.5rem;
+            }
+
+            .project-content {
+                padding: 20px;
+            }
+
+            .project-title {
+                font-size: 1.2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>🌟 Web1 Sites 🌟</h1>
+            <p class="subtitle">Портфолио проектов учеников</p>
+        </header>
+
+        <div class="projects-grid">
+            <!-- Проект Артёма -->
+            <a href="./base_site_Артем/index.html" class="project-card">
+                <div class="project-image"
+                    style="background-image: url('./base_site_Артем/image.png'); background-size: cover; background-position: center;">
+                </div>
+                <div class="project-content">
+                    <h2 class="project-title">⚽ Проект Артёма</h2>
+                    <p class="project-author">ФК Барселона</p>
+                    <p class="project-description">Сайт о легендарном футбольном клубе Барселона. Фигурки, товары и всё
+                        о лучшей команде мира!</p>
+                    <span class="project-btn">Перейти на сайт →</span>
+                </div>
+            </a>
+
+            <!-- Проект Меркурьева -->
+            <a href="./base_site_меркурьев/index.html" class="project-card">
+                <div class="project-image"
+                    style="background-image: url('./base_site_меркурьев/image.png'); background-size: cover; background-position: center;">
+                </div>
+                <div class="project-content">
+                    <h2 class="project-title">🚩 Проект Меркурьева</h2>
+                    <p class="project-author">СССР</p>
+                    <p class="project-description">Прикоснись к истории! Товары, сувениры и предметы времён Советского
+                        Союза.</p>
+                    <span class="project-btn">Перейти на сайт →</span>
+                </div>
+            </a>
+
+            <!-- Проект Напылова -->
+            <a href="./base_site_НАПЫЛОВ/index.html" class="project-card">
+                <div class="project-image"
+                    style="background: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3aRugNmoFc5_NhiMyJ5F3IsQtpKfZq2SKRg&s'); background-size: cover; background-position: center;">
+                </div>
+                <div class="project-content">
+                    <h2 class="project-title">🏍️ Проект Напылова</h2>
+                    <p class="project-author">BRP Техника</p>
+                    <p class="project-description">Раскрывай бездорожье! Мощная техника BRP: квадроциклы Outlander и
+                        другие модели.</p>
+                    <span class="project-btn">Перейти на сайт →</span>
+                </div>
+            </a>
+
+            <!-- Проект Стёпиной -->
+            <a href="./base_site_Стёпина/index.html" class="project-card">
+                <div class="project-image"
+                    style="background-image: url('./base_site_Стёпина/Rectangle 8.png'); background-size: cover; background-position: center;">
+                </div>
+                <div class="project-content">
+                    <h2 class="project-title">⛄ Проект Стёпиной</h2>
+                    <p class="project-author">Frozen World</p>
+                    <p class="project-description">Волшебный мир Холодного Сердца с фигурками и товарами
+                        любимых героев.</p>
+                    <span class="project-btn">Перейти на сайт →</span>
+                </div>
+            </a>
+
+            <!-- Проект Юнии -->
+            <a href="./base_site_Юния/index.html" class="project-card">
+                <div class="project-image"
+                    style="background-image: url('./base_site_Юния/Rectangle 8.png'); background-size: cover; background-position: center;">
+                </div>
+                <div class="project-content">
+                    <h2 class="project-title">🦄 Проект Юнии</h2>
+                    <p class="project-author">My Little Pony</p>
+                    <p class="project-description">Дружба это чудо! Значки, товары и всё о любимых пони из Эквестрии.
+                    </p>
+                    <span class="project-btn">Перейти на сайт →</span>
+                </div>
+            </a>
+        </div>
+
+        <footer>
+            <p>© 2026 Web1 Sites | Все проекты созданы учениками</p>
+            <p><a href="https://github.com/lankiser/web1_sites" target="_blank" rel="noopener noreferrer">🔗 GitHub Repository</a></p>
+        </footer>
+    </div>
+</body>
+
+</html>

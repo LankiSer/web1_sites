@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inspiration&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="bloxs/hero.css">
+    <link rel="stylesheet" href="bloxs/product.css">
+    <link rel="stylesheet" href="bloxs/product_block.css">
+    <link rel="stylesheet" href="bloxs/contacts.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const swiper = new Swiper('.swiper', {
+                direction: 'horizontal',
+                slidesPerView: 1,
+                loop: true,
+                pagination: {
+                    el: '.swiper-pagination',
+                    clickable: true,
+                },
+                navigation: {
+                    nextEl: '.swiper-button-next',
+                    prevEl: '.swiper-button-prev',
+                },
+                mousewheel: true
+            })
+        })
+    </script>
+    <title>Document</title>
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <div class="header-wrapper">
+                <button class="btn">
+                    <div class="circle">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                    <span>
+                        О нас
+                    </span>
+                </button>
+                <a href="/" class="logo">
+                    <img src="https://cdn.worldvectorlogo.com/logos/my-little-pony-g4-logo.svg" alt="">
+                </a>
+                <button class="btn invert">
+                    <div class="circle">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                    <span>
+                        Каталог
+                    </span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <section id="hero-block" class="hero-block margin-block">
+        <div class="container">
+            <div class="swiper">
+                <div class="swiper-wrapper">
+                    <div class="wrapper swiper-slide">
+                        <div class="left-side">
+                            <div class="main-info">
+                                <h1 class="mai-titel">
+                                    Мой маленький пони
+                                </h1>
+                                <p class="subtitel">
+                                    Дружба это чудо
+                                </p>
+                            </div>
+                            <button class="btn">
+                                <div class="circle">
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </div>
+                                <span>
+                                    Перейти в каталог
+                                </span>
+                            </button>
+                        </div>
+                        <div class="right-side" style="background-image: url(Rectangle\ 8.png);">
+                            <div class="product">
+                                <div class="image-holder">
+                                    <img src="image-2.png" alt="">
+                                </div>
+                                <div class="info-holder">
+                                    <div class="name">
+                                        Значок Пинки
+                                    </div>
+                                    <div class="price-holder">
+                                        <div class="prise">
+                                            200 руб/1шт
+                                        </div>
+                                        <div class="btn"><span>Заказать</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="wrapper swiper-slide">
+                        <div class="left-side">
+                            <div class="main-info">
+                                <h1 class="mai-titel">
+                                    Мой маленький пони
+                                </h1>
+                                <p class="subtitel">
+                                    Дружба это чудо
+                                </p>
+                            </div>
+                            <button class="btn">
+                                <div class="circle">
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </div>
+                                <span>
+                                    Перейти в каталог
+                                </span>
+                            </button>
+                        </div>
+                        <div class="right-side" style="background-image: url(Rectangle\ 8.png);">
+                            <div class="product">
+                                <div class="image-holder">
+                                    <img src="image-2.png" alt="">
+                                </div>
+                                <div class="info-holder">
+                                    <div class="name">
+                                        Значок Пинки
+                                    </div>
+                                    <div class="price-holder">
+                                        <div class="prise">
+                                            200 руб/1шт
+                                        </div>
+                                        <div class="btn"><span>Заказать</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="product-block" class="product-block margin-block">
+        <div class="container">
+            <h2>Наши Товары</h2>
+            <div class="wrapper">
+                <div class="product">
+                    <div class="image-holder">
+                        <img src="c:\Users\comp5\Downloads\image 2.png" alt="">
+                    </div>
+                    <div class="info-holder">
+                        <div class="name">
+                            Значок Пинки
+                        </div>
+                        <div class="price-holder">
+                            <div class="prise">
+                                200 руб/1шт
+                            </div>
+                            <div class="btn"><span>Заказать</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="product">
+                    <div class="image-holder">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXDRGE77EdFQ4aqIVm4-RYRuKTJF0oysg3Lsbozt4j2Q&s"
+                            alt="">
+                    </div>
+                    <div class="info-holder">
+                        <div class="name">
+                            Значок Рарити
+                        </div>
+                        <div class="price-holder">
+                            <div class="prise">
+                                400 руб/1шт
+                            </div>
+                            <div class="btn"><span>Заказать</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="product">
+                    <div class="image-holder">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQt0Ti5fWw1C4qsE553GTflCqu_aJxdNQyV_g&s"
+                            alt="">
+                    </div>
+                    <div class="info-holder">
+                        <div class="name">
+                            Значок Главной шестерки
+                        </div>
+                        <div class="price-holder">
+                            <div class="prise">
+                                150 руб/1шт
+                            </div>
+                            <div class="btn"><span>Заказать</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="product">
+                    <div class="image-holder">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTG_s4I82j6aiULLvI3vzuwdJ2GYDALOaKXVA&s"
+                            alt="">
+                    </div>
+                    <div class="info-holder">
+                        <div class="name">
+                            Значок Радуги деш
+                        </div>
+                        <div class="price-holder">
+                            <div class="prise">
+                                300 руб/1шт
+                            </div>
+                            <div class="btn"><span>Заказать</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="product">
+                    <div class="image-holder">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlP5BFyXUgS0Uwu4XyIFy5-hxB85zvOvS9Bw&s"
+                            alt="">
+                    </div>
+                    <div class="info-holder">
+                        <div class="name">
+                            Значок Пеа Батер
+                        </div>
+                        <div class="price-holder">
+                            <div class="prise">
+                                250 руб/1шт
+                            </div>
+                            <div class="btn"><span>Заказать</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="product">
+                    <div class="image-holder">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPAi4lm4Yb9vRknBmDhjfrcOpXOt6-6IsKYQ&s"
+                            alt="">
+                    </div>
+                    <div class="info-holder">
+                        <div class="name">
+                            Значок Твайлайт
+                        </div>
+                        <div class="price-holder">
+                            <div class="prise">
+                                190 руб/1шт
+                            </div>
+                            <div class="btn"><span>Заказать</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="contact-block" class="contact-block margin-block">
+        <div class="container">
+            <div class="holder">
+                <h2>Как связатся с нам:)</h2>
+                <div class="wrapper">
+                    <div class="left-side">
+                        <div class="contacts-holder">
+                            <div class="name">+7 999 999 99 99</div>
+                            <div class="value">номер продавца</div>
+                        </div>
+                        <div class="contacts-holder">
+                            <div class="name">Trixie6@gmail.com</div>
+                            <div class="value">почта продавца</div>
+                        </div>
+                    </div>
+                    <div class="right-side">
+                        <iframe
+                            src="https://yandex.ru/map-widget/v1/?um=constructor%3A952e98c4599cc6f2425490d274a89d187be0b884ebe37fa091472ca26ba932fa&amp;source=constructor"
+                            width="500" height="400" frameborder="0"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="container">
+            <div class="footer-wrapper">
+                <a href="/" class="logo">
+                    <img src="https://cdn.worldvectorlogo.com/logos/my-little-pony-g4-logo.svg" alt="">
+                </a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

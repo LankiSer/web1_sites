@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="blocks/hero.css">
+    <link rel="stylesheet" href="blocks/product.css">
+    <link rel="stylesheet" href="blocks/product_block.css">
+    <link rel="stylesheet" href="blocks/contacts.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const swiper = new Swiper('.swiper', {
+                direction: 'horizontal',
+                sliderPerView: 1,
+                loop: true,
+                pagination: {
+                    el: '.swiper-pagination',
+                    clickable: true,
+                },
+                navigation: {
+                    nextEl: '.swiper-button-next',
+                    prevEl: '.swiper-button-prev',
+                },
+                mousewheel: true,
+            })
+        })
+    </script>
+    <title>Document</title>
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <div class="header-wrapper">
+                <button class="btn">
+                    <div class="circle">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                    <span>
+                        О нас
+                    </span>
+                </button>
+                <a href="/" class="logo">
+                    <img src="https://9may.shop/image/cache/data/carnival/pobeda/znacok/cccrroshden-550x582.png" alt="">
+                </a>
+                <button class="btn invert">
+                    <div class="circle">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                    <span>
+                        Каталог
+                    </span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <section id="hero-block" class="hero-block margin-block">
+        <div class="container">
+            <div class="swiper">
+                <div class="swiper-wrapper">
+                    <div class="wrapper swiper-slide">
+                        <div class="left-side">
+                            <div class="main-info">
+                                <h1 class="main-titel">
+                                    СССР
+                                </h1>
+                                <p class="subtitle"> Прикоснись к истории </p>
+                            </div>
+                            <button class="btn">
+                                <div class="circle">
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </div>
+                                <span>
+                                    Перейти в каталог
+                                </span>
+                            </button>
+                        </div>
+                        <div class="right-side" style="background-image:url(image.png);">
+                            <div class="product">
+                                <div class="image-holder">
+                                    <img src="https://storage.yandexcloud.net/printio/assets/realistic_views/classic_tee/large/9a3d864d5be028b0ad4b2b62775775a892293659.jpg?1594301607"
+                                        alt="">
+                                </div>
+                                <div class="info-holder">
+                                    <div class="name">
+                                        Футболка СССР
+                                    </div>
+                                    <div class="price-holder">
+                                        <div class="price">
+                                            4999 Руб/1шт
+                                        </div>
+                                        <div class="btn"><span>Заказать</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="wrapper swiper-slide">
+                        <div class="left-side">
+                            <div class="main-info">
+                                <h1 class="main-titel">
+                                    СССР
+                                </h1>
+                                <p class="subtitle"> Прикоснись к истории </p>
+                            </div>
+                            <button class="btn">
+                                <div class="circle">
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </div>
+                                <span>
+                                    Перейти в каталог
+                                </span>
+                            </button>
+                        </div>
+                        <div class="right-side" style="background-image:url(image.png);">
+                            <div class="product">
+                                <div class="image-holder">
+                                    <img src="https://storage.yandexcloud.net/printio/assets/realistic_views/classic_tee/large/9a3d864d5be028b0ad4b2b62775775a892293659.jpg?1594301607"
+                                        alt="">
+                                </div>
+                                <div class="info-holder">
+                                    <div class="name">
+                                        Футболка СССР
+                                    </div>
+                                    <div class="price-holder">
+                                        <div class="price">
+                                            4999 Руб/1шт
+                                        </div>
+                                        <div class="btn"><span>Заказать</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="product-block" class="product-block margin-block">
+        <div class="container">
+            <h2>Наши товары</h2>
+            <div class="wrapper">
+                <div class="product">
+                    <div class="image-holder">
+                        <img src="https://storage.yandexcloud.net/printio/assets/realistic_views/classic_tee/large/9a3d864d5be028b0ad4b2b62775775a892293659.jpg?1594301607"
+                            alt="">
+                    </div>
+                    <div class="info-holder">
+                        <div class="name">
+                            Футболка СССР
+                        </div>
+                        <div class="price-holder">
+                            <div class="price">
+                                4999 Руб/1шт
+                            </div>
+                            <div class="btn"><span>Заказать</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="product">
+                    <div class="image-holder">
+                        <img src="https://i4.storeland.net/2/5811/158105802/afacdb/20210917144111-jpg-jpg.jpg" alt="">
+                    </div>
+                    <div class="info-holder">
+                        <div class="name">
+                            Невалящка из СССР
+                        </div>
+                        <div class="price-holder">
+                            <div class="price">
+                                4000 Руб
+                            </div>
+                            <div class="btn"><span>Заказать</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="product">
+                    <div class="image-holder">
+                        <img src="https://primamedia.ru/f/quiz_images/a7f75a2a8fb6561542f9c990882731eb.jpg" alt="">
+                    </div>
+                    <div class="info-holder">
+                        <div class="name">
+                            Пылесос
+                        </div>
+                        <div class="price-holder">
+                            <div class="price">
+                                7999 Руб
+                            </div>
+                            <div class="btn"><span>Заказать</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <section id="contact-block" class="contact-block margin-block">
+        <div class="container">
+            <div class="holder">
+                <h2>Контакты</h2>
+                <div class="wrapper">
+                    <div class="left-side">
+                        <div class="contacts-holder">
+                            <div class="name">Телефон</div>
+                            <div class="value">+7 777 777 77 77</div>
+                        </div>
+                        <div class="contacts-holder">
+                            <div class="name">Адрес</div>
+                            <div class="value">Где та</div>
+                        </div>
+                    </div>
+                    <div class="right-side">
+                        <iframe
+                            src="https://yandex.ru/map-widget/v1/?um=constructor%3A176442b2377a4d2744832815dfb09068a4c1ff348742603c643f5399f14daa22&amp;source=constructor"
+                            width="500" height="400" frameborder="0"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-wrapper">
+                <a href="/" class="logo">
+                    <img src="https://9may.shop/image/cache/data/carnival/pobeda/znacok/cccrroshden-550x582.png" alt="">
+                </a>
+                <!-- Контент футера -->
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
